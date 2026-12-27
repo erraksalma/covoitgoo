@@ -1,0 +1,27 @@
+
+body {
+    background-color: #f8faf9;
+    color: #26352c;
+    font-family: Arial, sans-serif;
+}
+
+.navbar-brand {
+    font-size: 25px;
+}
+
+.card {
+    border-radius: 12px;
+}
+
+.btn-success {
+    background-color: #198754;
+    border-color: #198754;
+}
+
+.btn-success:hover {
+    background-color: #146c43;
+}
+
+h1 {
+    color: #198754;
+}
