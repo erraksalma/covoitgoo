@@ -127,7 +127,7 @@ require_once __DIR__ . '/header.php';?>
 
         <div class="col-12">
             <p class="alert alert-info">
-                Aucun trajet trouvé.
+                Aucun trajet trouve
             </p>
         </div>
 

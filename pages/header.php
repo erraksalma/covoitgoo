@@ -21,6 +21,7 @@
             <a href="accueil.php" class="nav-link d-inline-block me-3">Accueil</a>
             <a href="#" class="nav-link d-inline-block me-3">Trajets</a>
             <a href="#" class="btn btn-success">Connexion</a>
+            <a href="inscription.php" class="btn btn-primary">Inscription</a>
         </div>
     </div>
 </nav>
