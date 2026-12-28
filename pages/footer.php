@@ -1,4 +1,4 @@
-```php
+
 </main>
 
 <footer class="text-center py-4 bg-white border-top">
@@ -9,4 +9,3 @@
 
 </body>
 </html>
-```

@@ -1,4 +1,4 @@
-```php
+
 <!DOCTYPE html>
 <html lang="fr">
 <head>
@@ -26,4 +26,3 @@
 </nav>
 
 <main class="container py-5">
-```
