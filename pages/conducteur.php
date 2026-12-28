@@ -1,11 +1,5 @@
+
 <?php
-
-ini_set('display_errors', 1);
-ini_set('display_startup_errors', 1);
-error_reporting(E_ALL);
-
-session_start();
-
 session_start();
 
 // user est connect?
@@ -60,39 +54,25 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 (driver_id, ville_depart, ville_arrive, heure, `date`, prix, places_disponibles)
                 VALUES (?, ?, ?, ?, ?, ?, ?)";
 
-try {
+        $stmt = mysqli_prepare($conn, $sql);
+        mysqli_stmt_bind_param(
+            $stmt,
+            "issssdi",
+            $driver_id,
+            $ville_depart,
+            $ville_arrive,
+            $heure,
+            $date,
+            $prix,
+            $places_disponibles
+        );
+        mysqli_stmt_execute($stmt);
+        mysqli_stmt_close($stmt);
 
-    mysqli_report(MYSQLI_REPORT_ERROR | MYSQLI_REPORT_STRICT);
-
-    $stmt = mysqli_prepare($conn, $sql);
-
-    mysqli_stmt_bind_param(
-        $stmt,
-        "issssdi",
-        $driver_id,
-        $ville_depart,
-        $ville_arrive,
-        $heure,
-        $date,
-        $prix,
-        $places_disponibles
-    );
-
-    mysqli_stmt_execute($stmt);
-
-    mysqli_stmt_close($stmt);
-
-    // Redirection seulement si l'insertion réussit
-    header('Location: conducteur.php?success=1');
-    exit();
-
-} catch (mysqli_sql_exception $e) {
-
-    // Afficher l'erreur MySQL
-    $erreur = "Erreur MySQL : " . $e->getMessage();
-
+        header('Location: conducteur.php?success=1');
+        exit();
+    }
 }
-
 require_once __DIR__ . '/header.php';
 
 ?>
