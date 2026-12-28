@@ -42,6 +42,21 @@ CREATE TABLE reviews (
     FOREIGN KEY (reservation_id) REFERENCES reservations(id)
 );
 
+
+mysql> USE covoitgoo;
+Database changed
+mysql> 
+mysql> ALTER TABLE trips
+    -> ADD COLUMN driver_id INT NULL AFTER id,
+    -> ADD CONSTRAINT fk_trips_driver
+    -> FOREIGN KEY (driver_id) REFERENCES users(id);
+Query OK, 6 rows affected (0.05 sec)
+Records: 6  Duplicates: 0  Warnings: 0
+
+mysql> 
+
+
+
 USE covoitgo;
 
 

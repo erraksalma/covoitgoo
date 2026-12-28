@@ -41,6 +41,10 @@ if (session_status() === PHP_SESSION_NONE) {
             <?php if (isset($_SESSION['user_id'])): ?>
 
                 <!-- user connecte -->
+                   <a href="conducteur.php" class="btn btn-success">
+                    Ajouter trajet
+                </a>
+
 
                 <span class="navbar-text me-2">
                     Bonjour <?= htmlspecialchars($_SESSION['user_nom']) ?>
@@ -49,7 +53,7 @@ if (session_status() === PHP_SESSION_NONE) {
                 <a href="deconnection.php" class="btn btn-danger">
                     Déconnexion
                 </a>
-
+               
             <?php else: ?>
 
                 <!-- user non connecte -->
